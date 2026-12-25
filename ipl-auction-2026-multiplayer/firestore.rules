@@ -1,0 +1,22 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isMember(roomId) {
+      return signedIn() &&
+        exists(/databases/$(database)/documents/rooms/$(roomId)/members/$(request.auth.uid));
+    }
+    match /rooms/{roomId} {
+      allow read: if isMember(roomId);
+      allow write: if false;
+      match /{document=**} {
+        allow read: if isMember(roomId);
+        allow write: if false;
+      }
+    }
+    match /players/{playerId} {
+      allow read: if signedIn();
+      allow write: if false;
+    }
+  }
+}

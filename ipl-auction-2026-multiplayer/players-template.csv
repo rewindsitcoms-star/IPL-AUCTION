@@ -1,0 +1,2 @@
+id,name,team2026,role,overseas,battingStyle,bowlingStyle,photoUrl,basePriceCrore,auctionStatus,careerStatsJson,season2026StatsJson
+example-player,Example Player,Chennai Super Kings,BAT,false,Right-hand bat,,https://example.com/player.jpg,1.0,auctioned,"{}","{}"

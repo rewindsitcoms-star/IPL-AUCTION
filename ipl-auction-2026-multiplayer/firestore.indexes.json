@@ -1,0 +1,8 @@
+{
+  "indexes": [
+    {"collectionGroup":"retentions","queryScope":"COLLECTION","fields":[{"fieldPath":"team","order":"ASCENDING"}]},
+    {"collectionGroup":"sales","queryScope":"COLLECTION","fields":[{"fieldPath":"team","order":"ASCENDING"}]},
+    {"collectionGroup":"sales","queryScope":"COLLECTION","fields":[{"fieldPath":"playerId","order":"ASCENDING"}]}
+  ],
+  "fieldOverrides": []
+}
